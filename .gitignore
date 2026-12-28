@@ -1,3 +1,15 @@
 .ipynb_checkpoints/
 __pycache__/
 *.pyc
+
+# Sauvegardes locales du notebook
+tp_admm_cp_avant_*.ipynb
+
+# Documents de travail personnels
+Presentation_TP_ADMM_FR.html
+TP_ADMM_explications.*
+Presentation_TP_ADMM.html
+*.zip
+
+# PDF
+*.pdf
