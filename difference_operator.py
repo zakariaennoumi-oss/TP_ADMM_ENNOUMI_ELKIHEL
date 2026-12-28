@@ -1,4 +1,6 @@
-"""Opérateur de différences entre pixels voisins (annexe A de l'énoncé).
+"""Differences between neighbouring pixels (operator T), NumPy version.
+
+The notebook uses an equivalent PyTorch version.
 
 T x      -> transform
 T^T z    -> transposed_transform
